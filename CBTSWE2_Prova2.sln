@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37806.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prova2.API", "Prova2.API\Prova2.API.csproj", "{7419B1F4-B8C2-4703-BA8D-3669E819EEB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prova2.Desktop", "Prova2.Desktop\Prova2.Desktop.csproj", "{865FBB20-D702-4B4B-9193-16CD6D3AE7C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prova2.Web", "Prova2.Web\Prova2.Web.csproj", "{1BDBBC74-65F2-4C06-8067-E80D997A3619}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7419B1F4-B8C2-4703-BA8D-3669E819EEB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7419B1F4-B8C2-4703-BA8D-3669E819EEB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7419B1F4-B8C2-4703-BA8D-3669E819EEB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7419B1F4-B8C2-4703-BA8D-3669E819EEB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{865FBB20-D702-4B4B-9193-16CD6D3AE7C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{865FBB20-D702-4B4B-9193-16CD6D3AE7C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{865FBB20-D702-4B4B-9193-16CD6D3AE7C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{865FBB20-D702-4B4B-9193-16CD6D3AE7C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BDBBC74-65F2-4C06-8067-E80D997A3619}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BDBBC74-65F2-4C06-8067-E80D997A3619}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BDBBC74-65F2-4C06-8067-E80D997A3619}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BDBBC74-65F2-4C06-8067-E80D997A3619}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D064714-71E3-4007-926F-E262392C843E}
+	EndGlobalSection
+EndGlobal
